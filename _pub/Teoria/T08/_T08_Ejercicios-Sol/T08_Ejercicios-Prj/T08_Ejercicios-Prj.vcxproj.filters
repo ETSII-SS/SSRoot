@@ -6,5 +6,6 @@
     <ClCompile Include="src\Demo5.cpp" />
     <ClCompile Include="DemoFundamentalMemoriaVirtual.cpp" />
     <ClCompile Include="src\Demo4.cpp" />
+    <ClCompile Include="DemoFundamentalMemoriaCompartida.cpp" />
   </ItemGroup>
 </Project>
