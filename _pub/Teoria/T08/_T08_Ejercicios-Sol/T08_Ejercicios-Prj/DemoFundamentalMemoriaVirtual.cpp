@@ -15,7 +15,7 @@ int main(int argc, char *argv[])
 	setlocale(LC_ALL, "Spanish"); // Previo
 	printf("\nPulse la tecla ESC para terminar\n\n");
 	while (true) {
-		printf("Dir: 0x%p, contenido: %d \n", &contador, contador++);
+		printf("Dir: 0x%p, contenido: %d \r", &contador, contador++);
 		Sleep(1000);
 		if (_kbhit()){
 			if (_getch() == 27)  // Tecla ESC
